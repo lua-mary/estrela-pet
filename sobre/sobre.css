@@ -1,0 +1,351 @@
+  
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body, html {
+    overflow-x: hidden;
+}
+.banner {
+    background-image: url("/img/gatos-products.jpg"); /* Substitua "img/banner.jpg" pelo caminho da sua imagem */
+    background-size: cover; /* Faz a imagem cobrir toda a seção */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Impede que a imagem se repita */
+    padding: 100px 0; /* Adicione um padding para espaçar a imagem */
+}
+.titulo {
+    text-align: center; /* Centraliza o texto */
+    color: #333; /* Define a cor do texto */
+    margin-bottom: 20px; /* Adiciona um espaço entre o texto e o próximo elemento */
+    margin-top: 3rem;
+    font-size: 25px;
+}
+
+.titulo p {
+    font-family: 'Montserrat';
+    line-height: 2.5rem;
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.titulo h2 {
+    margin-bottom: 2rem;
+    font-family: 'Afacad Flux';
+}
+
+#p_container {
+    background-color: #33333322;
+    width: 45vw;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 5rem;
+    margin-bottom: 4rem;
+}
+
+.body {
+    background-color: aliceblue;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    margin-bottom: 100px; /* Adiciona um espaço entre o texto e o próximo elemento */
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between; /* Espaça os itens igualmente */
+    align-items: center; /* Centraliza verticalmente */
+    padding: 10px 20px;
+}
+/* -----------------HEADER-RESP------------------------ */
+.pos-f-t{
+    display: none;
+}
+
+.pos-f-t div div span li{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    
+    
+}
+
+.pos-f-t div div span li button {
+    
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #0187a7;
+    
+}
+.pos-f-t div div span li button a{
+    text-decoration: none;
+    color: white;
+}
+div.pos-f-t div div span ul li a{
+    text-decoration: none;
+    color: white;
+   
+}
+/* -----------------HEADER-RESP-FIM-------------------- */
+
+.card{
+  width: 500px;
+  background-color: aliceblue;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px rgba(0,0,0,0.2);  
+  margin: 20px;
+  margin-bottom: 25px; /* Adiciona um espaço entre o texto e o próximo elemento */
+}
+.card img{
+    width: 100%;
+    height: auto;
+}
+.card-content{
+    padding: 16px;
+    color: black;
+    font-size: 20px;
+    line-height: 1.3;
+}
+.card-content h3{
+    font-family: 'Afacad Flux';
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    font-family: 'Montserrat';
+    text-align: justify;
+    margin: 1rem;
+}
+
+.banner3 {
+    position: relative; 
+    width: 100%; 
+    height: 200px;
+    overflow: hidden; 
+    margin-bottom: 85px; /* Adiciona um espaço entre o texto e o próximo elemento */
+}
+
+.banner3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.frase {
+    font-family: 'Afacad Flux';
+    position: absolute;
+    top: 0; /* Posiciona a frase no topo da imagem */
+    left: 0; /* Posiciona a frase na esquerda da imagem */
+    width: 100%; /* A frase ocupa toda a largura da imagem */
+    height: 100%; /* A frase ocupa toda a altura da imagem */
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo transparente escuro */
+    color: white; 
+    display: flex; /* Alinha o texto verticalmente */
+    align-items: center; /* Centraliza o texto verticalmente */
+    justify-content: center; /* Centraliza o texto horizontalmente */
+    font-size: 50px;
+    z-index: 1; /* Define o z-index da frase para que fique em cima da imagem */
+}
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.titulo1 {
+    text-align: center; /* Centraliza o texto */
+    justify-items: center;
+    color: #333; /* Define a cor do texto */
+    margin-bottom: 25px; /* Adiciona um espaço entre o texto e o próximo elemento */
+    margin-top: 3rem;
+    font-size: 35px;
+}
+.titulo1 h4 {
+    font-family: 'Afacad Flux';
+    margin-bottom: 2rem;
+    font-size: 35px;
+    margin: auto;
+}
+.Valores{
+    font-size: 25px;
+    text-align: center;
+}
+
+.Valores p {
+    font-family: 'Montserrat';
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+#valores_container {
+    background-color: #33333322;
+    width: 45rem;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 10%;
+    margin-bottom: 4rem;
+}
+
+@media (max-width: 999px) {
+    .titulo{
+        width: 90%; 
+        margin: auto;
+    }
+
+    .titulo h2 {
+        margin-top: 2.5rem;
+    }
+
+    .titulo1{
+        width: 90%; 
+        margin: auto;
+    }
+    #p_container {
+        background-color: #33333322;
+        width: 45rem;
+        margin: 0 auto;
+        padding: 2rem;
+        border-radius: 5rem;
+        margin-bottom: 4rem;
+    }
+
+    .titulo1 h4 {
+        margin-top: 2.5rem;
+    }
+
+    .Valores {
+        margin-top: 10px;
+        width: 80%;
+        text-align: center;
+        margin: auto;
+    }
+
+    .frase {
+        font-size: 20px;
+        margin: auto;
+        text-align: center;
+    }
+    .body{
+        width: 90%; 
+        margin: auto;
+    }
+    .banner3 {
+        position: relative; 
+        width: 100%; 
+        height: 200px;
+        overflow: hidden; 
+        margin-bottom: 85px; /* Adiciona um espaço entre o texto e o próximo elemento */
+    }
+    
+    .banner3 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .banner {
+        background-image: url("/img/gatos-products.jpg"); /* Substitua "img/banner.jpg" pelo caminho da sua imagem */
+        background-size: cover; /* Faz a imagem cobrir toda a seção */
+        background-position: center; /* Centraliza a imagem */
+        background-repeat: no-repeat; /* Impede que a imagem se repita */
+        padding: 100px 0; /* Adicione um padding para espaçar a imagem */
+    }
+    
+      
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: cursive;
+    }
+    .body{
+        background-color: aliceblue;
+    }
+    .card-container{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 100px;
+        margin-bottom: 100px; /* Adiciona um espaço entre o texto e o próximo elemento */
+    }
+    .card{
+      width: 500px;
+      background-color: aliceblue;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.2);  
+      margin: 20px;
+      margin-bottom: 25px; /* Adiciona um espaço entre o texto e o próximo elemento */
+    }
+    .card img{
+        width: 100%;
+        height: auto;
+    }
+    .card-content{
+        padding: 16px;
+    }
+    .card-content h3{
+        font-size: 30px;
+        margin-bottom: 8px;
+    }
+    .card-content{
+        color: black;
+        font-size: 20px;
+        line-height: 1.3;
+    }
+}
+nav .fa-solid {
+    color: white;
+    align-items: center;
+}
+
+body.dark-mode {
+    background-color: #252525;
+    color: #d5cbcb;
+}
+
+body.dark-mode .nav-link {
+    color: white;
+}
+
+.dark-mode h2 {
+    color: #d5cbcb;
+}
+
+.dark-mode .titulo p {
+    color: #d5cbcb;
+
+}
+
+.dark-mode .card {
+    background-color: rgb(149, 156, 162);
+}
+
+.dark-mode .titulo1 {
+    color: #d5cbcb;
+
+}
+
+.dark-mode #p_container {
+    background-color: #333;
+}
+
+.mobile-menu-icon button {
+    width: 30px; /* Ajuste a largura */
+    height: 30px; /* Ajuste a altura */
+    background: none; /* Remove qualquer fundo, se necessário */
+    border: none; /* Remove bordas */
+    padding: 0; /* Remove espaços internos */
+    cursor: pointer;
+    display: none;
+}
+
+.mobile-menu-icon button img.icon {
+    width: 25px; /* Ajuste a largura do ícone */
+    height: 25px; /* Ajuste a altura do ícone */
+}

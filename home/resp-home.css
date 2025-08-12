@@ -1,0 +1,238 @@
+
+@media (max-width:425px){
+    .pos-f-t div div span ul li a{
+      padding: 0px;
+      gap: 2px;
+      font: 1rem;
+      align-content: center;
+    }
+    .pos-f-t div div span ul {
+        gap: 10px
+      }
+
+      .pos-f-t div div span ul{
+        display: flex;
+        flex-direction: column-reverse;
+        list-style: none;
+        justify-content: center;
+        
+    }
+
+}
+@media (max-width: 1171px){
+    .pos-f-t{
+        display: block;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul{
+        display: flex;
+        list-style: none;
+        justify-content: center;
+        
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .login-button{
+        display: none;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+    }
+    
+
+}
+
+@media (max-width: 1024px) {
+
+    
+   
+    .pos-f-t{
+        display: block;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul{
+        display: flex;
+        list-style: none;
+        justify-content: space-around;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .login-button{
+        display: none;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+    }
+    
+
+
+    .titulo {
+        font-size: 20px;
+        margin-top: 2rem;
+    }
+
+    .titulo h2 {
+        font-size: 24px;
+        margin-bottom: 1.5rem;
+    }
+
+    .titulo p {
+        font-size: 16px;
+        line-height: 2rem;
+    }
+
+    #p_container {
+        width: 90%;
+        padding: 1.5rem;
+        border-radius: 2rem;
+    }
+
+    .guide-container{
+        gap: 20px;
+    }
+
+    .guide-section{
+        margin: auto;
+    }
+
+    .guide-section a {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .section-text{
+        width: 100%;
+        text-align: center;
+    }
+
+    .guide-section a img{
+        width: 60%;
+        
+        margin: auto;
+    }
+
+    .hero{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        gap: 20px;
+    }
+    #hero-text p {
+        margin: auto;
+        width: 100%;
+        
+    }
+
+    #planosTitle{
+        margin: auto;
+        font-size: 1.7rem;
+    }
+
+    #planTitle{
+        margin: auto;
+        font-size: 1.7rem;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .card {
+        width: 90%;
+        margin: 10px auto;
+        box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.2);
+    }
+   
+    div#adoptIT{
+        display: flex;
+        flex-direction: column;
+    }
+     #adoptIT img{
+        width: 50%;
+        margin: auto;
+        
+        
+    }
+    #adoptionText{
+        margin: auto;
+    }
+
+    .artics{
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    #planos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    article.plano{
+        width: 20rem;
+    }
+
+    
+    .valores {
+        padding: 20px 15px;
+    }
+
+    #valores_container p {
+        font-size: 16px; /* Reduz o tamanho da fonte */
+        line-height: 1.5; /* Ajusta a altura da linha */
+    }
+    div#footer_content{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        
+    }
+    .footer_social_media{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+    }
+    .footer-pag{
+        display: none;
+    }
+
+}
+@media (max-width: 768px) {
+    .guide-section a img{
+        width: 100%;
+        margin: auto;
+    }
+    .guide-section a {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+}
+
+
+
+

@@ -1,0 +1,131 @@
+@media (max-width:425px){
+    .pos-f-t div div span ul li a{
+      padding: 0px;
+      gap: 2px;
+      font: 1rem;
+      align-content: center;
+    }
+    .pos-f-t div div span ul {
+        gap: 10px
+      }
+
+      .pos-f-t div div span ul{
+        display: flex;
+        flex-direction: column-reverse;
+        list-style: none;
+        justify-content: center;
+        
+    }
+    
+}
+@media (max-width: 1171px){
+    
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul {
+        display: flex;
+        
+        list-style: none;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .login-button{
+        display: none;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+        
+    }
+    
+
+}
+
+@media (max-width: 1024px) {
+
+    main h1::after {
+        display: none;
+    }
+    main h2::after {
+        display: none;
+    }
+
+    .footer-pag{
+        display: none;
+    }
+
+    div#footer_content{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        
+    }
+    .footer_social_media{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    
+
+    div.pos-f-t{
+        display: block;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+    }
+    
+    .nav-list {
+        display: block;
+    }
+
+/* -----------------CABEÇALHO----------------- */
+.mobile-menu-icon {
+    display: block; /* Garante que ele esteja visível */
+    position: relative; /* Permite mover com margens */
+    margin: 10px auto 0; /* Move para baixo e centraliza */
+    text-align: center;
+}
+
+.mobile-menu-icon button {
+    display: block;
+}
+
+
+div.logo {
+    text-align: center; /* Centraliza o logo acima */
+    margin: auto;
+}
+
+nav.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+    align-items: center;
+    width: 100%;
+}
+nav.nav-item {
+    display: none;
+}
+.login-button {
+    display: none;
+}
+}

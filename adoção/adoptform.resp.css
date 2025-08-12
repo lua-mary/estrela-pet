@@ -1,0 +1,161 @@
+@media (max-width:425px){
+    .pos-f-t div div span ul li a{
+      padding: 0px;
+      gap: 2px;
+      font: 1rem;
+      align-content: center;
+    }
+    .pos-f-t div div span ul {
+        gap: 10px
+      }
+
+      div.pos-f-t div div span ul{
+        display: flex;
+        flex-direction: column-reverse;
+        list-style: none;
+        justify-content: center;
+        align-items: center;
+        
+    }
+}
+@media (max-width: 1171px){
+    .pos-f-t{
+        display: flex;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul {
+        display: flex;
+        
+        list-style: none;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .login-button{
+        display: none;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+        
+    }
+    
+
+}
+
+@media (max-width: 1024px) {
+
+    main h1::after {
+        display: none;
+    }
+    main h2::after {
+        display: none;
+    }
+    .footer-pag{
+        display: none;
+    }
+
+    
+   
+    div.pos-f-t{
+        display: block;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul{
+        display: flex;
+        list-style: none;
+        justify-content: space-around;
+    }
+
+    .nav-list {
+        display: block;
+    }
+
+
+    /* -----------------CABEÇALHO----------------- */
+.mobile-menu-icon {
+    display: block; /* Garante que ele esteja visível */
+    position: relative; /* Permite mover com margens */
+    margin: 10px auto 0; /* Move para baixo e centraliza */
+    text-align: center;
+}
+
+.mobile-menu-icon button {
+    display: none;
+}
+
+.logo {
+    text-align: center; /* Centraliza o logo acima */
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+    align-items: center;
+    width: 100%;
+}
+.nav-item {
+    display: none;
+}
+.login-button {
+    display: none;
+
+
+/* --------------------FIM--------------------- */
+
+    .form-container{
+        width: 100%;
+
+    }
+
+    div.form-wrapper{
+        width: 80%;
+
+    }
+
+
+
+
+    div#footer_content{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        
+    }
+
+    .footer_social_media{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+    }
+
+    ul .footer-pag{
+        display: none;
+    }
+
+}
+}
+    @media (max-width: 1000px){
+        .mobile-menu-icon button{
+            display: none;
+        }
+}
+

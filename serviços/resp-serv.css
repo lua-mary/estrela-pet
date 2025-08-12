@@ -1,0 +1,245 @@
+@media (max-width:425px){
+    .pos-f-t div div span ul li a{
+      padding: 0px;
+      gap: 2px;
+      font: 1rem;
+      align-content: center;
+    }
+    .pos-f-t div div span ul {
+        gap: 10px
+      }
+
+      .pos-f-t div div span ul{
+        display: flex;
+        flex-direction: column-reverse;
+        list-style: none;
+        justify-content: center;
+        
+    }
+
+    
+}
+@media (max-width: 1171px){
+    .pos-f-t{
+        display: block;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul {
+        display: flex;
+        
+        list-style: none;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .login-button{
+        display: none;
+    }
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+        align-items: center;
+        width: 100%;
+        
+    }
+    
+
+}
+
+@media (max-width: 1024px) {
+
+    main h1::after {
+        display: none;
+    }
+    main h1::after {
+        display: none;
+    }
+
+    
+   
+    .pos-f-t{
+        display: block;
+    }
+
+    .pos-f-t button{
+        margin: auto;
+    }
+
+    .pos-f-t div div span ul{
+        display: flex;
+        list-style: none;
+        justify-content: space-around;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+/* -----------------CABEÇALHO----------------- */
+.mobile-menu-icon {
+    display: block; /* Garante que ele esteja visível */
+    position: relative; /* Permite mover com margens */
+    margin: 10px auto 0; /* Move para baixo e centraliza */
+    text-align: center;
+}
+
+.mobile-menu-icon button {
+    display: none;
+}
+
+.logo {
+    text-align: center; /* Centraliza o logo acima */
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    flex-direction: column; /* Coloca logo e ícone um abaixo do outro */
+    align-items: center;
+    width: 100%;
+}
+.nav-item {
+    display: none;
+}
+.login-button {
+    display: none;
+}
+
+/* --------------------FIM--------------------- */
+
+/* ------------------CONTEUDO------------------ */
+    
+
+    section article{
+        width: 100%;
+       
+    }
+  
+        
+    
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+
+    }
+
+    .serviços{
+        gap: 30px;
+    }
+
+    div.serviços section {
+        margin: 0;
+       
+    }
+    
+    section.Novo-modelo{
+       width: 100vw;
+       overflow: hidden;
+       
+
+    }
+
+    section article{
+        text-align: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+        
+    }
+
+    section:hover {
+            transform: scale(1.0);
+
+    }
+    section article h2{
+        font-size: 1.5rem;
+        margin: auto;
+        text-align: center;
+    
+        
+    }
+
+    section article h2::before {
+        display: none;
+    }
+
+
+    .Novo-modelo article p {
+        width: 80vw;
+        text-align:center ;
+        margin-left: -80%;
+        
+        
+
+        
+        
+    }
+
+    /* Responsividade para telas menores que 768px */
+    body {
+        font-size: 0.9rem;
+    }
+
+    header {
+        padding: 1rem 2rem;
+    }
+
+    
+
+    .container {
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        flex-direction: column; /* Empilha os itens verticalmente */
+        align-items: center;
+    }
+
+    section {
+        margin: 1rem 0;
+    }
+
+    .Novo-modelo img {
+        width: 70%; /* Ajusta imagens para caberem melhor */
+        height: auto;
+        margin: auto;
+    }
+
+  
+    /* --------------------FIM--------------------- */
+
+
+
+    /* ------------------RODAPÉ------------------- */
+
+    div#footer_content{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        
+    }
+    .footer_social_media{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+    }
+    .footer-pag{
+        display: none;
+    }
+    /* --------------------FIM--------------------- */
+}
+
